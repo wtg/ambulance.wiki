@@ -1,3 +1,3 @@
 # WebTech Links
 * [GitHub Organization](http://github.com/wtg)
-* [Email WebTech](mailto:wtg@union.rpi.edu)
+* [Email WebTech](mailto:webtech@union.rpi.edu)
