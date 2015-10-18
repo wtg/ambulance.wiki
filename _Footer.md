@@ -1,1 +1,1 @@
-This repository and wiki are created by the Web Technologies Group (WebTech), a student group of the Rensselaer Union Student Senate.
+This repository and wiki are created by the [Web Technologies Group (WebTech)](http://www.rpiwtg.com/), a student group of the Rensselaer Union Student Senate.
