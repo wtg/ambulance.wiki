@@ -6,4 +6,4 @@ This wiki contains information useful for maintaining, updating, and modifying t
 * Coming soon
 
 ## Technical information
-* Coming soon
+* [Adding a new view](Technical-Information#adding-a-new-view)
