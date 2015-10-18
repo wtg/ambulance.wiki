@@ -1,5 +1,3 @@
-# Technical Information
-
 ### Adding a new view
 * Add a new file to the `public/views directory`, entitled `[view-name].html`.
 * Add a new file to the `public/js/controllers` directory, entitlted `[ViewName]Ctrl.js`.
